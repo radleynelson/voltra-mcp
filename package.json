@@ -1,0 +1,31 @@
+{
+  "name": "voltra-mcp",
+  "version": "0.1.0",
+  "description": "MCP server wrapping @voltras/node-sdk to let an LLM control Beyond Power Voltra units over BLE.",
+  "private": true,
+  "bin": {
+    "voltra-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@voltras/node-sdk": "^0.3.0",
+    "react-native": "file:./stubs/react-native",
+    "react-native-ble-plx": "file:./stubs/react-native-ble-plx",
+    "webbluetooth": "^3.7.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.6.0"
+  }
+}
